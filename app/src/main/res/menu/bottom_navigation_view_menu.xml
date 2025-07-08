@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/elonlar_item"
+        android:title="@string/e_lonlar"
+        android:icon="@drawable/icon_elonlar_24" />
+
+    <item android:id="@+id/elon_berish_item"
+        android:title="@string/e_lon_berish"
+        android:icon="@drawable/icon_elon_berish_24" />
+
+    <item android:id="@+id/chat_item"
+        android:title="@string/chat"
+        android:icon="@drawable/icon_barcha_foydalanuvchilar"/>
+
+    <item android:id="@+id/tolov_item"
+        android:title="@string/to_lov"
+        android:icon="@drawable/icon_tolov_24" />
+
+    <item android:id="@+id/sozlamalar_item"
+        android:title="@string/sozlamalar"
+        android:icon="@drawable/icon_sozlamalar_24" />
+
+</menu>

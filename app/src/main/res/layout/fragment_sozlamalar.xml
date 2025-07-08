@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/custom_background_style"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragments.base.SozlamalarFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/materialButton"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:background="@drawable/background_settings_info_button"
+                android:fontFamily="@font/work_sans_normal"
+                android:paddingStart="30dp"
+                android:paddingBottom="30dp"
+                android:text="@string/info"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/base_green_color"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="RtlSymmetry" />
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="120dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/materialButton">
+
+                <ImageView
+                    android:id="@+id/user_logo"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:importantForAccessibility="no"
+                    tools:ignore="ImageContrastCheck" />
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/user_fullname"
+                style="@style/custom_textView_style"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cardView3" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                app:cardCornerRadius="15dp"
+                style="@style/custom_cardview_style"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/user_fullname">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="10dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/statistika_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contextClickable="true"
+                        android:drawableLeft="@drawable/icon_statistika_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/statistika"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/language_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_til_sozlamasi_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/til_sozlamalari"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/help_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_telefon_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/yordam_va_qo_llab_quvvatlash"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/share_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_havola_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/do_stlarni_taklif_qilish"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <Switch
+                        android:id="@+id/theme_rejim"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_tun_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/mavzu_rejimi"
+                        style="@style/custom_switch_style"
+                        tools:ignore="RtlHardcoded,UseSwitchCompatOrMaterialXml,VisualLintButtonSize" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/xizmatlar_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/flag"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/davlat_xizmatlari"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/mualliflar_btn"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_mualliflar_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/dastur_mualliflari"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/gray"/>
+
+                    <TextView
+                        android:id="@+id/auth_btn__"
+                        style="@style/custom_textView_style2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/icon_logout_24"
+                        android:drawablePadding="10dp"
+                        android:minHeight="48dp"
+                        android:padding="10dp"
+                        android:text="@string/tizimdan_chiqish"
+                        android:textSize="18sp"
+                        tools:ignore="RtlHardcoded,UseCompatTextViewDrawableXml" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
